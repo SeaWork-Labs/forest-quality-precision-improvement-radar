@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "天然林保护修复招投标商机雷达"
+display_name_en: "Natural Forest Protection and Restoration Tender Radar"
+short_description: "天然林保护修复招中标快查，核验林分范围、管护责任、修复抚育、设施验收和金额口径"
+description: "查询天然林保护修复、天然林资源保护、天然林管护及明确相关的调查规划、停伐管护、修复抚育、设施物资、监理监测和验收审计等招中标线索。默认全国近30天第1页，按需核验保护修复对象、林班小班与面积、天然林类型、管护责任、作业设计、抚育修复措施、设施设备、工期验收、资质人员和金额口径；区分调查规划、管护巡护、修复抚育、配套采购、监理监测和验收服务，不把普通造林绿化、商业采伐、未明确关联天然林的一般巡护、单纯设备采购或森林防火病虫害项目默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机或保护修复成效结论。"
+default_prompt: "使用 $natural-forest-protection-restoration-radar 查询天然林保护修复招投标商机，默认全国近30天第1页，并按需核验林分范围、管护责任、修复抚育、设施验收和金额口径。"
+examples_zh:
+- "查询云南近30天天然林保护修复招投标商机，先展示第1页，并按调查规划、管护巡护、修复抚育、设施物资、监理监测和验收服务分类。"
+- "核验我提供的天然林保护修复公告，整理保护对象、林班小班、面积与林分类型、管护责任、作业设计、抚育修复、设施设备、工期验收、资质人员和价格口径。"
+- "分析天然林保护修复招中标情况，未指定时间时默认近6个月，区分调查规划、管护巡护、修复抚育、配套采购、监理监测和验收审计，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find natural forest protection and restoration tender opportunities in Yunnan from the past 30 days, starting with page one and grouping survey or planning, patrol management, restoration tending, facilities or equipment, supervision or monitoring, and acceptance services."
+- "Check my natural forest protection and restoration notice for stated targets, compartments and area, forest type, management duties, operation design, restoration tending, facilities, schedule and acceptance, personnel qualifications, and price basis."
+- "Analyze natural forest protection and restoration tenders and awards, defaulting to the past six calendar months when unspecified, separating survey and planning, patrol management, restoration tending, supporting procurement, supervision or monitoring, and acceptance or audit while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "天然林保护修复招投标商机雷达"
+  short_description: "天然林保护修复招中标快查，核验林分范围、管护责任、修复抚育、设施验收和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $natural-forest-protection-restoration-radar 查询天然林保护修复招投标商机，默认全国近30天第1页，并按需核验林分范围、管护责任、修复抚育、设施验收和金额口径。"
